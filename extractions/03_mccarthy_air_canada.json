@@ -1,0 +1,34 @@
+{
+ "incident_date": {
+  "value": "NOT STATED",
+  "quote": ""
+ },
+ "developer": {
+  "value": "NOT STATED",
+  "quote": ""
+ },
+ "deployer": {
+  "value": "Air Canada",
+  "quote": "it is still just a part of Air Canada’s website"
+ },
+ "ai_system": {
+  "value": "Air Canada website chatbot",
+  "quote": "incorrect advice from the airline’s chatbot"
+ },
+ "harm_category": {
+  "value": "unclear",
+  "quote": "he suffered damages as a result of the inaccurate information"
+ },
+ "harm_description": {
+  "value": "The chatbot told a customer he could apply for a bereavement fare retroactively, which was wrong, and he paid the full fare.",
+  "quote": "The chatbot suggested that Mr. Moffatt could retroactively apply for bereavement fares"
+ },
+ "affected_parties": {
+  "value": "Jake Moffatt",
+  "quote": "Jake Moffatt sought a refund from Air Canada"
+ },
+ "location": {
+  "value": "NOT STATED",
+  "quote": ""
+ }
+}

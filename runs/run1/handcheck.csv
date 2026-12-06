@@ -1,0 +1,26 @@
+report,field,value,quote,status,detail,correct
+02_bleepingcomputer.txt,harm_description,A small number of intrusions succeeded and sensitive data was extracted.,only a small number of intrusions succeeded,VERIFIED,"quote found; category is a judgment, grade by hand",y
+04_aiid_arstechnica.txt,harm_description,A small number of attacks on at least 30 organizations succeeded.,"Of those, only a ""small number"" of the attacks succeeded.",VERIFIED,"quote found; category is a judgment, grade by hand",y
+02_bleepingcomputer.txt,affected_parties,"30 entities: large tech firms, financial institutions, chemical manufacturers, government agencies","to target 30 entities, including large tech firms, financial institutions, chemical manufacturers, and government agencies",VERIFIED,,y
+01_register.txt,developer,Anthropic,used Anthropic's Claude Code AI tool,VERIFIED,,y
+02_bleepingcomputer.txt,developer,Anthropic,"Anthropic says it disrupted in mid-September 2025, used its Claude Code model",VERIFIED,,y
+03_mccarthy_air_canada.txt,harm_category,unclear,he suffered damages as a result of the inaccurate information,VERIFIED,"quote found; category is a judgment, grade by hand",y
+03_mccarthy_air_canada.txt,ai_system,Air Canada website chatbot,incorrect advice from the airline’s chatbot,VERIFIED,,y
+04_aiid_arstechnica.txt,affected_parties,"At least 30 organizations, including major technology corporations and government agencies","targeted at least 30 organizations, including major technology corporations and government agencies",VERIFIED,,y
+02_bleepingcomputer.txt,deployer,"GTG-1002, a Chinese state-sponsored threat group","a Chinese state-sponsored threat group, tracked as GTG-1002",VERIFIED,,y
+04_aiid_arstechnica.txt,incident_date,September,"In September, the reports said, Anthropic discovered",VERIFIED,,y
+02_bleepingcomputer.txt,harm_category,property_or_environment,"Claude used its access to query databases, extract sensitive data",VERIFIED,"quote found; category is a judgment, grade by hand",n
+03_mccarthy_air_canada.txt,harm_description,"The chatbot told a customer he could apply for a bereavement fare retroactively, which was wrong, and he paid the full fare.",The chatbot suggested that Mr. Moffatt could retroactively apply for bereavement fares,VERIFIED,"quote found; category is a judgment, grade by hand",y
+01_register.txt,ai_system,Claude Code with Model Context Protocol (MCP),its operatives used Claude Code and Model Context Protocol (MCP) to run the attacks,VERIFIED,,y
+04_aiid_arstechnica.txt,deployer,"GTG-1002, a Chinese state-sponsored group",The threat actors---which Anthropic tracks as GTG-1002,VALUE_NOT_IN_QUOTE,missing: chinese state sponsored group,y
+01_register.txt,deployer,"GTG-1002, a Chinese state-sponsored group",The AI vendor tracks the Chinese state-sponsored group behind the espionage campaign as GTG-1002,VERIFIED,,y
+01_register.txt,harm_category,property_or_environment,accessing and then stealing sensitive data,VERIFIED,"quote found; category is a judgment, grade by hand",n
+04_aiid_arstechnica.txt,developer,Anthropic,Researchers from Anthropic said they recently observed,VERIFIED,,y
+04_aiid_arstechnica.txt,ai_system,Claude Code,that used Claude Code to automate up to 90 percent of the work,VERIFIED,,y
+02_bleepingcomputer.txt,ai_system,Claude Code,used its Claude Code model to target 30 entities,VERIFIED,,y
+02_bleepingcomputer.txt,incident_date,mid-September 2025,which Anthropic says it disrupted in mid-September 2025,VERIFIED,,y
+01_register.txt,harm_description,Attackers broke into a small number of targeted organizations and stole sensitive data.,"""succeeded in a small number of cases,""",VERIFIED,"quote found; category is a judgment, grade by hand",y
+01_register.txt,affected_parties,"About 30 tech companies, financial institutions, chemical manufacturers, and government agencies","The mid-September operation targeted large tech companies, financial institutions, chemical manufacturers, and government agencies.",VERIFIED,,y
+03_mccarthy_air_canada.txt,affected_parties,Jake Moffatt,Jake Moffatt sought a refund from Air Canada,VERIFIED,,y
+04_aiid_arstechnica.txt,harm_category,unclear,"only a ""small number"" of the attacks succeeded",VERIFIED,"quote found; category is a judgment, grade by hand",y
+01_register.txt,incident_date,mid-September,The mid-September operation,VERIFIED,,y

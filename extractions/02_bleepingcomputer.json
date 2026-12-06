@@ -1,0 +1,34 @@
+{
+ "incident_date": {
+  "value": "mid-September 2025",
+  "quote": "which Anthropic says it disrupted in mid-September 2025"
+ },
+ "developer": {
+  "value": "Anthropic",
+  "quote": "Anthropic says it disrupted in mid-September 2025, used its Claude Code model"
+ },
+ "deployer": {
+  "value": "GTG-1002, a Chinese state-sponsored threat group",
+  "quote": "a Chinese state-sponsored threat group, tracked as GTG-1002"
+ },
+ "ai_system": {
+  "value": "Claude Code",
+  "quote": "used its Claude Code model to target 30 entities"
+ },
+ "harm_category": {
+  "value": "property_or_environment",
+  "quote": "Claude used its access to query databases, extract sensitive data"
+ },
+ "harm_description": {
+  "value": "A small number of intrusions succeeded and sensitive data was extracted.",
+  "quote": "only a small number of intrusions succeeded"
+ },
+ "affected_parties": {
+  "value": "30 entities: large tech firms, financial institutions, chemical manufacturers, government agencies",
+  "quote": "to target 30 entities, including large tech firms, financial institutions, chemical manufacturers, and government agencies"
+ },
+ "location": {
+  "value": "NOT STATED",
+  "quote": ""
+ }
+}

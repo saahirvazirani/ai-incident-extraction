@@ -1,0 +1,34 @@
+{
+ "incident_date": {
+  "value": "mid-September",
+  "quote": "The mid-September operation"
+ },
+ "developer": {
+  "value": "Anthropic",
+  "quote": "used Anthropic's Claude Code AI tool"
+ },
+ "deployer": {
+  "value": "GTG-1002, a Chinese state-sponsored group",
+  "quote": "The AI vendor tracks the Chinese state-sponsored group behind the espionage campaign as GTG-1002"
+ },
+ "ai_system": {
+  "value": "Claude Code with Model Context Protocol (MCP)",
+  "quote": "its operatives used Claude Code and Model Context Protocol (MCP) to run the attacks"
+ },
+ "harm_category": {
+  "value": "property_or_environment",
+  "quote": "accessing and then stealing sensitive data"
+ },
+ "harm_description": {
+  "value": "Attackers broke into a small number of targeted organizations and stole sensitive data.",
+  "quote": "\"succeeded in a small number of cases,\""
+ },
+ "affected_parties": {
+  "value": "About 30 tech companies, financial institutions, chemical manufacturers, and government agencies",
+  "quote": "The mid-September operation targeted large tech companies, financial institutions, chemical manufacturers, and government agencies."
+ },
+ "location": {
+  "value": "NOT STATED",
+  "quote": ""
+ }
+}
